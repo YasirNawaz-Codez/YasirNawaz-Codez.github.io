@@ -328,6 +328,6 @@ window.SITE = {
   /* ---------- Contact ---------- */
   contact: {
     heading: "Get in touch",
-    text: "Open to data science and ML roles from May 2027, and to fully funded PhD positions."
+    text: "Open to data science and ML roles from May 2027, and to PhD positions."
   }
 };

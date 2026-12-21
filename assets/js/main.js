@@ -233,7 +233,7 @@
     return h("section", { class: "wrap section o-about", id: "about" }, [
       h("div", { class: "about reveal" }, [
         picture(a.photo, a.photoAlt, "", false, 1353, 736),
-        h("div", { class: "about-text" }, [h("p", { class: "kicker", text: "About" }), h("h2", { class: "h2", text: "About me" })]
+        h("div", { class: "about-text" }, [h("h2", { class: "h2", text: "About me" })]
           .concat(a.paragraphs.map(function (t) { return h("p", { text: t }); })))
       ])
     ]);
@@ -244,7 +244,7 @@
     var rest = S.research.slice(1);
     var url = function (r) { return "research/" + r.slug + "/"; };
     return h("section", { class: "wrap section o-research", id: "research" }, [
-      h("div", { class: "section-head reveal" }, [h("p", { class: "kicker", text: "Featured research" }), h("h2", { class: "h2", text: "My research" })]),
+      h("div", { class: "section-head reveal" }, [h("h2", { class: "h2", text: "My research" })]),
       link(url(first), { class: "card feature reveal" }, [
         first.image ? picture(first.image, first.imageAlt, "", false, 768, 1024) : null,
         h("div", { class: "feature-body" }, [
@@ -307,7 +307,7 @@
 
     return h("section", { class: "wrap section o-projects", id: "projects" }, [
       h("div", { class: "projects-head reveal" }, [
-        h("div", null, [h("p", { class: "kicker", text: "Selected projects" }), h("h2", { class: "h2", text: "Projects" })]),
+        h("h2", { class: "h2", text: "Projects" }),
         h("div", { class: "filters", role: "group", "aria-label": "Filter projects" }, chips)
       ]),
       grid, moreWrap
@@ -318,13 +318,13 @@
     return h("section", { class: "wrap section o-exp", id: "experience" }, [
       h("div", { class: "two-col" }, [
         h("div", { class: "reveal" }, [
-          h("p", { class: "kicker", text: "Experience" }), h("h2", { class: "h2", text: "Experience" }),
+          h("h2", { class: "h2", text: "Experience" }),
           h("ol", { class: "timeline" }, S.experience.map(function (e) {
             return h("li", null, [h("div", { class: "when", text: e.dates }), h("h3", { text: e.role + " · " + e.org }), h("p", { text: e.text })]);
           }))
         ]),
         h("div", { class: "reveal" }, [
-          h("p", { class: "kicker", text: "Education and leadership" }), h("h2", { class: "h2", text: "Education and leadership" }),
+          h("h2", { class: "h2", text: "Education and leadership" }),
           h("div", { class: "stack-list" }, S.education.map(function (e) {
             return h("div", { class: "card lift edu" }, [
               h("div", { class: "edu-top" }, [h("h3", { text: e.title }), e.tag ? h("span", { class: "tag", text: e.tag }) : null]),
@@ -338,7 +338,7 @@
 
   function skillsSection() {
     return h("section", { class: "wrap section o-skills", "aria-label": "Technical expertise" }, [
-      h("p", { class: "kicker reveal", text: "Technical expertise" }),
+      h("h2", { class: "h2 reveal", text: "Technical expertise" }),
       h("div", { class: "skills" }, S.skills.map(function (g) {
         return h("div", { class: "reveal" }, [h("h3", { text: g.group }), h("div", { class: "pills" }, g.items.map(function (s) { return h("span", { class: "pill", text: s }); }))]);
       }))
