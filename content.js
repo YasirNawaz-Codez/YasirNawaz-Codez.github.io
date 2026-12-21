@@ -86,8 +86,8 @@ window.SITE = {
 
   /* ---------- About ---------- */
   about: {
-    photo: "assets/img/presenting",
-    photoAlt: "Yasir presenting CrisisMMD++ at IEEE BigData 2026",
+    photo: "assets/img/about",
+    photoAlt: "Yasir Nawaz smiling outside on a snowy day",
     paragraphs: [
       "I earned my Bachelor of Science in Computer Science at FAST-NUCES in Pakistan and then worked as a programmer analyst at Aga Khan University Hospital, supporting systems for community health programs. That work showed me how much public health facilities rely on good data and good tools, and it made me want my work to help people in healthcare who need it most. Even a small project or paper can contribute to that, and maybe one day help save someone.",
       "That goal brought me to the University of Central Arkansas. My research looks at what happens when models meet imperfect data: missing labels, shifted microscopy images and rewards that can be gamed. I have also built a brain tumor classifier trained on more than 7,000 MRI scans, and implemented Zero-DCE, a model that brightens low-light images without needing paired training data.",

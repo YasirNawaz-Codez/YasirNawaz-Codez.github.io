@@ -232,7 +232,7 @@
     var a = S.about;
     return h("section", { class: "wrap section o-about", id: "about" }, [
       h("div", { class: "about reveal" }, [
-        picture(a.photo, a.photoAlt, "", false, 1353, 736),
+        picture(a.photo, a.photoAlt, "", false, 803, 803),
         h("div", { class: "about-text" }, [h("h2", { class: "h2", text: "About me" })]
           .concat(a.paragraphs.map(function (t) { return h("p", { text: t }); })))
       ])
