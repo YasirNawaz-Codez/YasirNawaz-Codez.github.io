@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yasirnawaz-codez.github.io/sitemap.xml
