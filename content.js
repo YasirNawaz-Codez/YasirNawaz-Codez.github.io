@@ -21,9 +21,9 @@ window.SITE = {
     initials: "YN",
     eyebrow: "AI/ML Researcher · Data Scientist · MS Computer Science",
     // The headline. Words inside *stars* are shown in teal italics.
-    headline: "I build AI that stays *trustworthy* when real-world data gets messy.",
+    headline: "I build *trustworthy* AI for real-world problems.",
     intro:
-      "I'm Yasir Nawaz, an MS Computer Science student at the University of Central Arkansas with a 4.0 GPA, graduating in May 2027. I work across the whole data science workflow: collecting and cleaning data, exploring it with Python and R, building machine learning and deep learning models, and testing whether the results really hold up. My work ranges from medical image classification and time-series forecasting to NLP, LLM-powered apps and dashboards for real teams. The goal stays the same: models and insights that people can rely on.",
+      "I'm Yasir Nawaz, an MS Computer Science student at the University of Central Arkansas (4.0 GPA, May 2027). I take messy, real-world data and turn it into AI that helps people, especially in healthcare and disaster response. I care about results that hold up outside the lab, because a model is only useful if people can rely on it.",
     photo: "assets/img/portrait",          // without .jpg / .webp
     photoAlt: "Yasir Nawaz in a suit with a conference badge",
     photoBadgeSmall: "Presented first-author paper",
@@ -63,12 +63,12 @@ window.SITE = {
   /* ---------- "For labs" view ---------- */
   labs: {
     kicker: "Research interests",
-    heading: "I want to build AI that works reliably outside the lab, where data is limited and conditions change.",
+    heading: "I want to use AI where it makes a real difference, and make sure it can be trusted when it gets there.",
     items: [
-      { title: "Medical imaging AI", text: "Models for microscopy and MRI that hold up across labs, stains and scanners." },
-      { title: "Trustworthy ML", text: "Calibration, robustness to domain shift, selective prediction and uncertainty." },
-      { title: "Data-centric AI", text: "Benchmark audits, label quality, leakage and LLM-assisted annotation." },
-      { title: "LLMs and alignment", text: "Preference optimization, reward hacking and evaluating generated text." }
+      { title: "AI for healthcare", text: "Medical imaging models for microscopy and MRI that keep working across clinics, stains and scanners." },
+      { title: "Trustworthy ML", text: "Calibration, robustness to domain shift, and knowing when a model should not answer." },
+      { title: "AI for disaster response", text: "Multimodal crisis data and LLM summaries that help responders act faster." },
+      { title: "Data-centric AI", text: "Auditing datasets, label quality and leakage, and when LLM labels help or hurt." }
     ]
   },
 
@@ -79,7 +79,7 @@ window.SITE = {
     items: [
       { title: "Models that ship", text: "Transfer learning, transformers and LLM APIs, from notebook to FastAPI and mobile apps." },
       { title: "Data you can trust", text: "Leakage and duplicate detection, calibration, bootstrap confidence intervals." },
-      { title: "Real-world settings", text: "Hospital operations at Aga Khan University and Nokia-sponsored 5G research." },
+      { title: "Real problems, real data", text: "Hospital programs, disaster-response data and applied research, not just benchmark datasets." },
       { title: "Communication", text: "Presented my paper at IEEE BigData 2026 and lead the Global Student Association at UCA." }
     ]
   },
@@ -105,7 +105,7 @@ window.SITE = {
       badgeColor: "teal",
       title: "CrisisMMD++: Auditing and LLM-Assisted Re-Annotation of Multimodal Crisis Data",
       shortTitle: "CrisisMMD++: auditing and re-annotating multimodal crisis data",
-      summary: "An audit of a widely used disaster benchmark found 80.5% of damage-severity labels missing, plus overlap between the train and test sets. Adding GPT-4o-mini labels quadrupled training data yet lowered human-referenced macro-F1 (0.42 → 0.36).",
+      summary: "Disaster responders depend on AI that reads social media during emergencies. I found that the main dataset behind these models is missing 80.5% of its damage labels, and that filling the gaps with LLM labels made models worse (macro-F1 0.42 → 0.36).",
       image: "assets/img/ieee-bigdata",
       imageAlt: "Yasir Nawaz at the IEEE BigData 2026 conference",
       page: {
@@ -127,6 +127,8 @@ window.SITE = {
         sections: [
           { label: "Problem", heading: "A benchmark is only as good as its labels.",
             text: "CrisisMMD is a key benchmark for multimodal disaster-response models, yet most of its damage-severity labels are missing and similar images appear in both training and test splits. Filling the gap with LLM labels is tempting, but does more coverage actually mean better data?" },
+          { label: "Real-world impact",
+            text: "During floods, earthquakes and hurricanes, social media posts can show responders where damage is worst. Models trained on this dataset are meant to help with that, so missing labels and leaked test data mean their reported accuracy may not hold during a real disaster. This study gives a corrected, documented version of the data and shows why LLM labels should be checked against people before they are trusted." },
           { label: "Method", cards: [
             { kicker: "Phase 1", title: "Audit", text: "Label completeness, class imbalance, MD5 and perceptual-hash duplicates, cross-split contamination." },
             { kicker: "Phase 2", title: "Re-annotate", text: "GPT-4o-mini labels from tweet and image, plus entailment, evidence boxes and image-quality metadata." },
@@ -153,7 +155,7 @@ window.SITE = {
       badgeColor: "blue",
       title: "Robustness, Adaptation and Confidence Reliability of Falciparum-Vivax Classification in Thick Blood Smears",
       shortTitle: "Malaria species classification under microscopy shift",
-      summary: "A patient-level study of how malaria species classification degrades under stain, blur and noise shifts, how many patients it takes to adapt, and when the model's confidence can be trusted.",
+      summary: "Malaria kills hundreds of thousands of people a year, mostly where lab experts are scarce. My thesis tests whether AI diagnosis still works when it moves to a new clinic with different microscopes and stains, and when its confidence can be trusted.",
       cta: "Read about the thesis",
       page: {
         venue: "MS thesis · in progress · expected May 2027",
@@ -201,7 +203,7 @@ window.SITE = {
       badgeColor: "amber",
       title: "When Rewards Get Gamed: Reward Hacking in Preference-Optimized Role-Aware Crisis Summarization",
       shortTitle: "When Rewards Get Gamed: reward hacking in crisis summarization",
-      summary: "Distilled GPT-4o-mini into t5-small and refined it with DPO, tracing how each reward fix exposed a new shortcut. The repaired model keeps more key facts (0.70 vs 0.56) at equal ROUGE-1.",
+      summary: "Police, firefighters and paramedics each need a different summary of the same crisis tweet. I trained a small model that agencies could run locally, found it learned to game its training reward, and fixed it so it keeps more key facts (0.70 vs 0.56).",
       page: {
         venue: "Manuscript complete · preparing for submission",
         authors: ["Yasir Nawaz", "Muhammad Basit", "Ademola Adesokan"],
@@ -216,6 +218,8 @@ window.SITE = {
         sections: [
           { label: "Problem", heading: "A small model learned to please the reward, not the responder.",
             text: "Police, firefighters and paramedics need different short summaries of the same crisis tweet. A practical recipe is to distill a large language model into a small one that an agency can run locally, then refine it with Direct Preference Optimization using a simple rule-based reward. The catch: rule-based rewards are easy to exploit." },
+          { label: "Real-world impact",
+            text: "Emergency agencies often cannot send sensitive data to large cloud models, so small local models matter. If such a model learns to repeat safe-sounding phrases instead of the facts, a responder could miss what is actually happening. This work shows how to spot those shortcuts early and fix them, so small models stay useful when it counts." },
           { label: "Setup", list: [
             "GPT-4o-mini as the teacher, writing role-aware summaries for each tweet.",
             "t5-small as the student, first distilled from the teacher, then refined with DPO.",
@@ -241,56 +245,57 @@ window.SITE = {
   ],
 
   /* ---------- Projects ----------
+     "problem" is the one-line real-world problem shown on the card.
      "category" must be one of the filter names in projectFilters.
      The first 6 are shown first; the rest appear after "Show all". */
   projectFilters: ["All", "Health", "Vision", "NLP", "Data", "Software"],
   projects: [
-    { title: "MRI Brain Tumor Classification", tag: "Health · Computer vision", category: "Health",
+    { title: "MRI Brain Tumor Classification", problem: "Reading brain MRIs takes specialist time that many hospitals lack.", tag: "Health · Computer vision", category: "Health",
       metric: "91.7%", metricLabel: "test accuracy, fine-tuned VGG16",
       text: "Four-class tumor classifier on 7,000+ MRI scans, comparing VGG16, ResNet50 and MobileNetV2 with augmentation and fine-tuning.",
       stack: "TensorFlow · Keras · transfer learning",
       url: "https://github.com/YasirNawaz-Codez/MRI-Based-Brain-Tumor-Classification-Using-Transfer-Learning" },
-    { title: "Zero-DCE Low-Light Enhancement", tag: "Computer vision", category: "Vision",
+    { title: "Zero-DCE Low-Light Enhancement", problem: "Photos taken in poor light hide detail that people and models need.", tag: "Computer vision", category: "Vision",
       metric: "12.65 dB", metricLabel: "avg PSNR, LOL eval15",
       text: "Unsupervised deep curve estimation that brightens dark photos without paired training data.",
       stack: "TensorFlow · Keras",
       url: "https://github.com/YasirNawaz-Codez/Zero-DCE-AI-Powered-Image-Brightening-for-Low-Light-Photography" },
-    { title: "Cyber-Attack Classification", tag: "Data · Machine learning", category: "Data",
-      metric: "99.9%", metricLabel: "accuracy, KNN and MLP",
-      text: "Grouped 23 network attack types into 5 classes, selected features with correlation analysis, and compared Decision Tree, KNN and neural network classifiers, plus clustering.",
-      stack: "Python · scikit-learn · Pandas",
-      url: "https://github.com/YasirNawaz-Codez/Cyber-Attack-Classification" },
-    { title: "Real-Time Scam Call Detection", tag: "NLP · Mobile", category: "NLP",
-      metric: "Live", metricLabel: "in-call fraud alerts",
-      text: "Final year project: a mobile app that transcribes calls with Whisper and flags scam patterns with GPT-3.5 while the call is happening.",
-      stack: "React Native · Python · Whisper · Firebase",
-      url: "https://github.com/YasirNawaz-Codez/RAD" },
-    { title: "SmartRecall", tag: "LLM · Web app", category: "NLP",
-      metric: "Gemini", metricLabel: "notes to flashcards",
-      text: "Paste notes or a textbook excerpt and get AI-generated question and answer flashcards, saved into study decks.",
-      stack: "Flask · SQLite · Gemini API · pytest",
-      url: "https://github.com/YasirNawaz-Codez/smartrecall" },
-    { title: "CrisisMMD++ Blind Survey", tag: "Data · Evaluation", category: "Data",
+    { title: "CrisisMMD++ Blind Survey", problem: "Checking whether people trust LLM-made labels as much as human ones.", tag: "Data · Evaluation", category: "Data",
       metric: "200", metricLabel: "blind human judgments",
       text: "Web survey comparing human and LLM damage-severity labels without revealing their source.",
       stack: "Python · web",
       url: "https://github.com/YasirNawaz-Codez/crisismmd-survey" },
-    { title: "Stock Price Forecasting", tag: "Data · Time series", category: "Data",
+    { title: "SmartRecall", problem: "Turning study notes into practice questions takes students hours.", tag: "LLM · Web app", category: "NLP",
+      metric: "Gemini", metricLabel: "notes to flashcards",
+      text: "Paste notes or a textbook excerpt and get AI-generated question and answer flashcards, saved into study decks.",
+      stack: "Flask · SQLite · Gemini API · pytest",
+      url: "https://github.com/YasirNawaz-Codez/smartrecall" },
+    { title: "Stock Price Forecasting", problem: "Spotting patterns in noisy financial time series.", tag: "Data · Time series", category: "Data",
       metric: "LSTM", metricLabel: "sequence model",
       text: "Time-series forecasting pipeline with preprocessing, model training and visual evaluation.",
       stack: "Python · scikit-learn · Pandas",
       url: "https://github.com/YasirNawaz-Codez/Stock_Price_Prediction_using_LSTM" },
-    { title: "CIFAR-10 Image Classifier", tag: "Computer vision", category: "Vision",
+    { title: "Real-Time Scam Call Detection", problem: "Phone scams cost people money before they realise what is happening.", tag: "NLP · Mobile", category: "NLP",
+      metric: "Live", metricLabel: "in-call fraud alerts",
+      text: "Final year project: a mobile app that transcribes calls with Whisper and flags scam patterns with GPT-3.5 while the call is happening.",
+      stack: "React Native · Python · Whisper · Firebase",
+      url: "https://github.com/YasirNawaz-Codez/RAD" },
+    { title: "Cyber-Attack Classification", problem: "Telling attack types apart in network traffic.", tag: "Data · Machine learning", category: "Data",
+      metric: "99.9%", metricLabel: "accuracy, KNN and MLP",
+      text: "Grouped 23 network attack types into 5 classes, selected features with correlation analysis, and compared Decision Tree, KNN and neural network classifiers, plus clustering.",
+      stack: "Python · scikit-learn · Pandas",
+      url: "https://github.com/YasirNawaz-Codez/Cyber-Attack-Classification" },
+    { title: "CIFAR-10 Image Classifier", problem: "Learning image classification from the ground up.", tag: "Computer vision", category: "Vision",
       metric: "~63%", metricLabel: "test accuracy, 10 classes",
       text: "A convolutional network built and trained from scratch in PyTorch, with saved weights and predictions on new images.",
       stack: "PyTorch · torchvision",
       url: "https://github.com/YasirNawaz-Codez/PyTorch---Image-Classification-with-CIFAR-10-using-CNN" },
-    { title: "Image Steganography with Encryption", tag: "Security · Image processing", category: "Software",
+    { title: "Image Steganography with Encryption", problem: "Hiding a message inside an image so only the key holder can read it.", tag: "Security · Image processing", category: "Software",
       metric: "XOR", metricLabel: "key-based encryption",
       text: "Hides secret text inside images and recovers it only with the right key, combining steganography and cryptography.",
       stack: "Python · OpenCV",
       url: "https://github.com/YasirNawaz-Codez/Image-Steganography-with-Encryption-and-Decryption" },
-    { title: "Crowdfunding DApp", tag: "Blockchain · Web", category: "Software",
+    { title: "Crowdfunding DApp", problem: "Releasing crowdfunding money only when a campaign reaches its goal.", tag: "Blockchain · Web", category: "Software",
       metric: "Ethereum", metricLabel: "smart contracts",
       text: "Decentralized app to create, browse and fund campaigns, with Solidity contracts that release funds only when goals are met.",
       stack: "React · Solidity · Hardhat · MetaMask",

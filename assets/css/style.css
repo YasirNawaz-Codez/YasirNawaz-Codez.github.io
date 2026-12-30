@@ -189,6 +189,8 @@ a:hover .arr, .card:hover .arr { transform: translateX(6px); }
 .metric b { font-family: var(--serif); font-weight: 400; font-size: 34px; color: var(--teal); line-height: 1; }
 .metric span { font-size: 14px; color: var(--muted); }
 .project p { color: var(--muted); font-size: 16px; }
+.project .problem { color: var(--text-2); font-size: 15px; padding-left: 12px; border-left: 2px solid var(--teal); }
+.project .problem span { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--teal); }
 .project .stack { font-family: var(--mono); font-size: 12px; color: var(--faint); }
 .project .more { padding-top: 8px; font-size: 15px; }
 .show-more { display: flex; justify-content: center; margin-top: 32px; }

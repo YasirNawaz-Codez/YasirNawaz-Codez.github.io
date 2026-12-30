@@ -286,6 +286,7 @@
         var card = link(p.url, { class: "card project pop", "aria-label": p.title + " on GitHub" }, [
           h("span", { class: "tag", text: p.tag }),
           h("h3", { text: p.title }),
+          p.problem ? h("p", { class: "problem" }, [h("span", { text: "Problem " }), p.problem]) : null,
           h("div", { class: "metric" }, [h("b", { text: p.metric }), h("span", { text: p.metricLabel })]),
           h("p", { text: p.text }),
           h("span", { class: "stack", text: p.stack }),
